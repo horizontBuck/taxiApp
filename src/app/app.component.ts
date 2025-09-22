@@ -13,6 +13,11 @@ import { HeaderComponent } from './ui/header/header.component';
 import { XhoraComponent } from './components/xhora/xhora.component';
 import { XhoradetailComponent } from './components/xhoradetail/xhoradetail.component';
 import { ResumenComponent } from './components/resumen/resumen.component';
+import { MobileBookingComponent } from './components/mobile-booking/mobile-booking.component';
+import { MobileStep2FormComponent } from './components/mobile-step2-form/mobile-step2-form.component';
+import { MobileStep3SummaryComponent } from './components/mobile-step3-summary/mobile-step3-summary.component';
+import { MobileStep1ServicePickerComponent } from './components/mobile-step1-service-picker/mobile-step1-service-picker.component';
+import { MobileStep4SummaryComponent } from './components/mobile-step4-summary/mobile-step4-summary.component';
 
 @Component({
   selector: 'app-root',
@@ -28,11 +33,16 @@ import { ResumenComponent } from './components/resumen/resumen.component';
     HeaderComponent,
     XhoraComponent,
     XhoradetailComponent,
-    ResumenComponent
+    ResumenComponent,
+    MobileBookingComponent,
+    MobileStep2FormComponent,
+    MobileStep3SummaryComponent,
+    MobileStep1ServicePickerComponent,
+    MobileStep4SummaryComponent
   ],
   templateUrl: './app.component.html',
-  styleUrl: './app.component.css'
-})
+  styleUrls: ['./app.component.css']   
+  })
 export class AppComponent {
   title = 'taxi1';
 

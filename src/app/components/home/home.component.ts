@@ -11,6 +11,6 @@ import { VirtualRouterService } from '../../services/virtual-router.service';
 })
 export class HomeComponent {
 constructor(
-  public virtual: VirtualRouterService
+  public virtual: VirtualRouterService,
 ){}
 }
